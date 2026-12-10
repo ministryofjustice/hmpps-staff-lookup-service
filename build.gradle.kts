@@ -1,7 +1,7 @@
 plugins {
   id("com.gorylenko.gradle-git-properties") version "2.5.4"
   id("org.owasp.dependencycheck") version "12.2.0"
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.0.15"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
   kotlin("plugin.spring") version "2.3.0"
 }
 
@@ -30,7 +30,7 @@ dependencies {
 
   runtimeOnly("org.springframework.boot:spring-boot-starter-jdbc")
   implementation("org.flywaydb:flyway-core:11.20.3")
-  implementation("org.postgresql:postgresql:42.7.14")
+  implementation("org.postgresql:postgresql:42.7.15")
   runtimeOnly("org.postgresql:r2dbc-postgresql:1.1.3.RELEASE")
   runtimeOnly("org.flywaydb:flyway-database-postgresql:11.20.3")
 
